@@ -1,0 +1,27 @@
+<svg width="200" height="52" viewBox="0 0 200 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Node icon -->
+  <circle cx="26" cy="26" r="24" stroke="url(#logoGradSVG)" stroke-width="2"/>
+  <circle cx="26" cy="26" r="5.5" fill="url(#logoGradSVG)"/>
+  <!-- Connecting lines (N, S, E, W) -->
+  <line x1="26" y1="8" x2="26" y2="18" stroke="url(#logoGradSVG)" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="26" y1="34" x2="26" y2="44" stroke="url(#logoGradSVG)" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="8" y1="26" x2="18" y2="26" stroke="url(#logoGradSVG)" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="34" y1="26" x2="44" y2="26" stroke="url(#logoGradSVG)" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Wordmark: MAXnet -->
+  <!-- M -->
+  <text x="62" y="34" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="#F1F5F9" letter-spacing="-1">MA</text>
+  <!-- X in gradient -->
+  <text x="110" y="34" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="url(#textGradSVG)" letter-spacing="-1">X</text>
+  <!-- net in lighter weight -->
+  <text x="130" y="34" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" fill="#F1F5F9" letter-spacing="-1">net</text>
+  <defs>
+    <linearGradient id="logoGradSVG" x1="2" y1="2" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="textGradSVG" x1="110" y1="10" x2="130" y2="36" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+</svg>
