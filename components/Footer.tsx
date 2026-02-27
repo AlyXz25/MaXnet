@@ -28,23 +28,28 @@ export default function Footer() {
                     }}
                 >
                     {/* Logo */}
-                    <a href="/" style={{ display: "flex", alignItems: "center", gap: "0.5rem", textDecoration: "none" }}>
-                        <svg width="24" height="24" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <circle cx="14" cy="14" r="13" stroke="url(#footerGrad)" strokeWidth="1.5" />
-                            <circle cx="14" cy="14" r="3" fill="url(#footerGrad)" />
-                            <line x1="14" y1="5" x2="14" y2="9" stroke="url(#footerGrad)" strokeWidth="1.5" strokeLinecap="round" />
-                            <line x1="14" y1="19" x2="14" y2="23" stroke="url(#footerGrad)" strokeWidth="1.5" strokeLinecap="round" />
-                            <line x1="5" y1="14" x2="9" y2="14" stroke="url(#footerGrad)" strokeWidth="1.5" strokeLinecap="round" />
-                            <line x1="19" y1="14" x2="23" y2="14" stroke="url(#footerGrad)" strokeWidth="1.5" strokeLinecap="round" />
+                    <a href="/" style={{ display: "flex", alignItems: "center", gap: "0.625rem", textDecoration: "none" }}>
+                        <svg width="26" height="26" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="30" height="30" rx="8" fill="url(#footerGrad)" fillOpacity="0.08" />
+                            <path d="M15 7L22 11V19L15 23L8 19V11L15 7Z" stroke="url(#footerGrad)" strokeWidth="1.5" strokeLinejoin="round" />
+                            <circle cx="15" cy="15" r="2.5" fill="url(#footerGrad)" />
+                            <path d="M15 7V12" stroke="url(#footerGrad)" strokeWidth="1.5" strokeLinecap="round" />
+                            <path d="M8 11L12 13.5" stroke="url(#footerGrad)" strokeWidth="1.5" strokeLinecap="round" />
+                            <path d="M22 11L18 13.5" stroke="url(#footerGrad)" strokeWidth="1.5" strokeLinecap="round" />
                             <defs>
-                                <linearGradient id="footerGrad" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+                                <linearGradient id="footerGrad" x1="0" y1="0" x2="30" y2="30" gradientUnits="userSpaceOnUse">
                                     <stop stopColor="#3B82F6" />
                                     <stop offset="1" stopColor="#06B6D4" />
                                 </linearGradient>
                             </defs>
                         </svg>
-                        <span style={{ fontSize: "1rem", fontWeight: 800, color: "#f1f5f9", letterSpacing: "-0.02em" }}>
-                            MA<span style={{ backgroundImage: "linear-gradient(135deg, #3b82f6, #06b6d4)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent", backgroundClip: "text" }}>X</span>net
+                        <span style={{
+                            fontSize: "1.125rem",
+                            fontWeight: 800,
+                            color: "#f8fafc",
+                            letterSpacing: "-0.03em",
+                        }}>
+                            Ma<span style={{ backgroundImage: "linear-gradient(135deg, #3b82f6, #06b6d4)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>X</span>net
                         </span>
                     </a>
 
@@ -88,7 +93,7 @@ export default function Footer() {
                     }}
                 >
                     <p style={{ color: "rgba(148, 163, 184, 0.35)", fontSize: "0.8rem", margin: 0 }}>
-                        © {new Date().getFullYear()} MAXnet. All rights reserved.
+                        © {new Date().getFullYear()} MaXnet. All rights reserved.
                     </p>
                     <p style={{ color: "rgba(148, 163, 184, 0.35)", fontSize: "0.8rem", margin: 0 }}>
                         Built for growing businesses.

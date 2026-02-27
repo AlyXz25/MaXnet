@@ -140,17 +140,6 @@ export default function Hero() {
                         See How It Works
                     </a>
                 </div>
-
-                {/* Scarcity note */}
-                <p
-                    style={{
-                        fontSize: "0.8125rem",
-                        color: "rgba(148, 163, 184, 0.65)",
-                        fontWeight: 400,
-                    }}
-                >
-                    Currently onboarding a limited number of founding automation partners.
-                </p>
             </div>
         </section>
     );

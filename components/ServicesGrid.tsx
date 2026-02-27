@@ -171,17 +171,7 @@ export default function ServicesGrid() {
                                 >
                                     {service.body}
                                 </p>
-                                <div
-                                    style={{
-                                        marginTop: "auto",
-                                        paddingTop: "0.5rem",
-                                        color: "#06b6d4",
-                                        fontSize: "1rem",
-                                        fontWeight: 600,
-                                    }}
-                                >
-                                    →
-                                </div>
+
                             </div>
                         </div>
                     ))}

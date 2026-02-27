@@ -1,118 +1,128 @@
-const traits = ["Workflow Optimization", "Automation Architecture", "Systems Thinking"];
+const capabilities = ["Systems Architecture", "Revenue Operations", "AI Workflows", "Process Automation"];
 
 export default function FounderSection() {
     return (
         <section
             id="founder"
             style={{
-                padding: "6rem 0",
+                padding: "8rem 0",
                 backgroundColor: "var(--bg-surface)",
             }}
         >
             <div className="section-container">
-                <div style={{ textAlign: "center", marginBottom: "3rem" }}>
-                    <span className="eyebrow">The Founder</span>
-                    <h2 className="section-title">
-                        You&apos;re Working With{" "}
-                        <span className="gradient-text">the Builder</span>, Not a Project Manager
+                <div style={{ textAlign: "center", marginBottom: "4rem" }}>
+                    <span className="eyebrow" style={{ display: "inline-block", padding: "0.5rem 1.25rem", borderRadius: "99px", border: "1px solid var(--border-subtle)", background: "var(--bg-card)", marginBottom: "1.5rem" }}>01. About Us</span>
+                    <h2 className="section-title" style={{ fontSize: "clamp(2.5rem, 5vw, 3.5rem)" }}>
+                        The Growth Architect behind <span className="gradient-text">MaXnet</span>.
                     </h2>
                 </div>
 
                 <div
                     style={{
-                        display: "flex",
-                        flexWrap: "wrap",
-                        gap: "3rem",
-                        alignItems: "center",
-                        maxWidth: "860px",
+                        display: "grid",
+                        gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
+                        gap: "4rem",
+                        maxWidth: "1024px",
                         margin: "0 auto",
+                        background: "var(--bg-card)",
+                        border: "1px solid var(--border-subtle)",
+                        borderRadius: "32px",
+                        padding: "clamp(2rem, 5vw, 4rem)",
+                        boxShadow: "0 20px 40px -20px rgba(0,0,0,0.1)",
+                        alignItems: "center",
                     }}
                 >
-                    {/* Founder image */}
+                    {/* Image Column */}
                     <div
                         style={{
-                            flex: "0 0 auto",
-                            width: "220px",
-                            height: "220px",
-                            borderRadius: "16px",
+                            width: "100%",
+                            aspectRatio: "1/1",
+                            borderRadius: "24px",
                             overflow: "hidden",
-                            border: "2px solid rgba(59, 130, 246, 0.25)",
-                            boxShadow: "0 0 40px rgba(59, 130, 246, 0.15)",
-                            margin: "0 auto",
-                            flexShrink: 0,
+                            border: "1px solid var(--border-subtle)",
+                            boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.05)",
                         }}
                     >
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
                             src="/arpit-saha.jpg"
-                            alt="Arpit Saha — Founder, MAXnet"
-                            style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
+                            alt="Arpit Saha — CEO, MaXnet"
+                            style={{
+                                width: "100%",
+                                height: "100%",
+                                objectFit: "cover",
+                                objectPosition: "center 20%",
+                                display: "block"
+                            }}
                         />
                     </div>
 
-                    {/* Bio */}
-                    <div style={{ flex: "1 1 340px" }}>
-                        <h3
+                    {/* Content Column */}
+                    <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
+                        <div>
+                            <h3
+                                style={{
+                                    fontSize: "2rem",
+                                    fontWeight: 800,
+                                    color: "var(--text-primary)",
+                                    marginBottom: "0.25rem",
+                                    letterSpacing: "-0.02em"
+                                }}
+                            >
+                                Arpit Saha
+                            </h3>
+                            <p
+                                style={{
+                                    color: "var(--text-secondary)",
+                                    fontSize: "1rem",
+                                    fontWeight: 600,
+                                    margin: 0,
+                                }}
+                            >
+                                CEO & Lead Architect
+                            </p>
+                        </div>
+
+                        <p
                             style={{
-                                fontSize: "1.5rem",
-                                fontWeight: 800,
                                 color: "var(--text-primary)",
-                                marginBottom: "0.25rem",
+                                fontSize: "1.0625rem",
+                                lineHeight: 1.8,
+                                opacity: 0.9,
+                                margin: 0,
                             }}
                         >
-                            Arpit Saha
-                        </h3>
-                        <p
-                            style={{
-                                color: "#3b82f6",
-                                fontSize: "0.9375rem",
-                                fontWeight: 600,
-                                marginBottom: "1.25rem",
-                            }}
-                        >
-                            AI Automation Systems Builder
+                            An engineer and AI automation systems builder, Arpit builds highly-efficient pipelines that help growing B2B agencies and startups scale rapidly. His deep focus on practical automation architecture lets him eliminate manual operations and implement systems that drive time-to-revenue since day one.
                         </p>
                         <p
                             style={{
-                                color: "var(--text-secondary)",
-                                fontSize: "0.9375rem",
-                                lineHeight: 1.75,
-                                marginBottom: "1.5rem",
+                                color: "var(--text-primary)",
+                                fontSize: "1.0625rem",
+                                lineHeight: 1.8,
+                                opacity: 0.9,
+                                margin: 0,
                             }}
                         >
-                            Arpit builds AI automation systems that help growing businesses eliminate
-                            manual operations and scale with confidence. His focus is on practical
-                            automation architecture — designing workflows, pipelines, and integrations
-                            that solve real operational problems, not hypothetical ones.
-                        </p>
-                        <p
-                            style={{
-                                color: "var(--text-secondary)",
-                                fontSize: "0.9375rem",
-                                lineHeight: 1.75,
-                                marginBottom: "1.75rem",
-                            }}
-                        >
-                            When you work with MAXnet, you work directly with Arpit — no handoffs,
-                            no junior team members, no disconnect between strategy and execution.
+                            When you work with MaXnet, you work directly with Arpit — ensuring zero disconnect between strategy and execution.
                         </p>
 
-                        {/* Trait chips */}
-                        <div style={{ display: "flex", flexWrap: "wrap", gap: "0.625rem" }}>
-                            {traits.map((trait) => (
+                        {/* Capability Pills */}
+                        <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1rem" }}>
+                            {capabilities.map((cap) => (
                                 <span
-                                    key={trait}
+                                    key={cap}
                                     style={{
-                                        background: "rgba(59, 130, 246, 0.1)",
-                                        border: "1px solid rgba(59, 130, 246, 0.2)",
+                                        background: "rgba(255, 255, 255, 0.03)",
+                                        border: "1px solid rgba(255, 255, 255, 0.08)",
                                         color: "var(--text-secondary)",
-                                        borderRadius: "9999px",
-                                        padding: "0.3rem 0.875rem",
+                                        borderRadius: "99px",
+                                        padding: "0.4rem 1rem",
                                         fontSize: "0.8125rem",
                                         fontWeight: 500,
+                                        letterSpacing: "0.01em"
                                     }}
                                 >
-                                    {trait}
+                                    {cap}
                                 </span>
                             ))}
                         </div>
